@@ -74,6 +74,17 @@
             "description": "Abertas, para a Cloud API da Meta.",
             "items": [
                 {
+                    "name": "kapso-python",
+                    "url": "https://github.com/Joselier3/kapso-python",
+                    "description": "SDK Python da comunidade para usar a Cloud API pela Kapso: webhooks tipados, envio de todos os tipos de mensagem e upload de mídia.",
+                    "tags": [
+                        "codigo-aberto",
+                        "gratis",
+                        "sdk"
+                    ],
+                    "added": "2026-11-30"
+                },
+                {
                     "name": "whatsapp-api-js",
                     "url": "https://github.com/Secreto31126/whatsapp-api-js",
                     "description": "Biblioteca TypeScript leve e sem dependências para a Cloud API.",
